@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop - Plant Paradise</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navigation Bar Start -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-success sticky-top">
+      <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="#">Plant Paradise</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="products.html"> Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="services.html"> Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <li class="nav-item"><a class="nav-link text-white" href="contact.html">Contact</a></li>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navigation Bar End -->
+
+    <!-- Products Section -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Plants Collection</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/IndoorPlants.jpg" class="card-img-top" alt="Indoor Plant">
+            <div class="card-body">
+              <h5 class="card-title">Indoor Plant</h5>
+              <p class="card-text">Perfect for brightening up your home interiors.</p>
+              <a href="#" class="btn btn-success">Buy Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Repeat for more products -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/OutdoorPlants.jpg" class="card-img-top" alt="Outdoor Plant">
+            <div class="card-body">
+              <h5 class="card-title">Outdoor Plant</h5>
+              <p class="card-text">Ideal for balconies, gardens and outdoor spaces.</p>
+              <a href="#" class="btn btn-success">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat for more products -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/FloweringPlants.jpg" class="card-img-top" alt="Outdoor Plant">
+            <div class="card-body">
+              <h5 class="card-title">Flowering Plants</h5>
+              <p class="card-text">Ideal for balconies, gardens and outdoor spaces.</p>
+              <a href="#" class="btn btn-success">Buy Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Add more cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter Section -->
+  <section class="bg-light py-4">
+    <div class="container">
+      <h2 class="text-center mb-4">Browse Our Collection</h2>
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <button class="btn btn-outline-success">Indoor</button>
+        <button class="btn btn-outline-success">Outdoor</button>
+        <button class="btn btn-outline-success">Bonsai</button>
+        <button class="btn btn-outline-success">Succulents</button>
+        <button class="btn btn-outline-success">Air Purifying</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Product Card Start -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/snakeplant.jpg" class="card-img-top" alt="Snake Plant">
+            <div class="card-body">
+              <h5 class="card-title">Snake Plant</h5>
+              <p class="card-text text-muted">৳450 - Excellent air purifier for bedrooms.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product Card End -->
+
+        <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/minibonsaitree.jpg" class="card-img-top" alt="Bonsai Tree">
+            <div class="card-body">
+              <h5 class="card-title">Mini Bonsai Tree</h5>
+              <p class="card-text text-muted">৳850 - Perfect for desk or tabletop decor.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-warning text-dark">Medium Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/alovera.jpg" class="card-img-top" alt="Aloe Vera">
+            <div class="card-body">
+              <h5 class="card-title">Aloe Vera</h5>
+              <p class="card-text text-muted">৳300 - Medicinal and easy to maintain.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/JadePlant.jpg" class="card-img-top" alt="JadePlant">
+            <div class="card-body">
+              <h5 class="card-title">Jade Plant</h5>
+              <p class="card-text text-muted">৳300 - Jade plants help improve indoor air quality by absorbing carbon dioxide and releasing oxygen</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/kamini.jpg" class="card-img-top" alt="Kamini">
+            <div class="card-body">
+              <h5 class="card-title">Kamini</h5>
+              <p class="card-text text-muted">৳300 -Like many green plants, Kamini helps purify the air by absorbing pollutants and releasing oxygen..</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/Cactus.jpg" class="card-img-top" alt="Cactus">
+            <div class="card-body">
+              <h5 class="card-title">Cactus</h5>
+              <p class="card-text text-muted">৳300 - Their unique shapes and textures add a modern, decorative touch to homes, offices, and gardens.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more products as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+<footer class="bg-dark text-white pt-4 pb-2 mt-5">
+  <div class="container text-center">
+    <h5 class="mb-3">Follow Us</h5>
+    <div class="mb-4">
+      <a href="https://facebook.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://twitter.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://youtube.com" class="text-white fs-5" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p class="mb-0 small">&copy; 2025 Plant Paradise. All rights reserved.</p>
+  </div>
+</footer>
+
+     <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

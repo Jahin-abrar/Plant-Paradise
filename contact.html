@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plant Paradise - Online Plant Store</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navigation Bar Start -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-success sticky-top">
+      <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="#">Plant Paradise</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="products.html"> products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="services.html"> Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <li class="nav-item"><a class="nav-link text-white" href="contact.html">Contact</a></li>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navigation Bar End -->
+
+     <!-- Header -->
+  <header class="bg-light text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Get in Touch</h1>
+      <p class="lead text-muted">We'd love to hear from you. Drop us a message or visit our store!</p>
+    </div>
+  </header>
+
+  <!-- Contact Form & Info -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Contact Form -->
+        <div class="col-md-6">
+          <h3>Contact Form</h3>
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required />
+            </div>
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="subject" placeholder="Subject" required />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-6">
+          <h3>Contact Information</h3>
+          <p><strong>Phone:</strong> +880 1626624724</p>
+          <p><strong>Email:</strong> support@plantparadise.com</p>
+          <p><strong>Address:</strong> Khulna, Bangladesh</p>
+
+          <h4 class="mt-4">Business Hours</h4>
+          <ul class="list-unstyled">
+            <li>Monday - Friday: 9:00 AM – 6:00 PM</li>
+            <li>Saturday: 10:00 AM – 4:00 PM</li>
+            <li>Sunday: Closed</li>
+          </ul>
+
+          <h4 class="mt-4">Follow Us</h4>
+          <div class="social-icons">
+    <a href="#" class="fa-brands fa-facebook-f"></a>
+    <a href="#" class="fa-brands fa-twitter"></a>
+    <a href="#" class="fa-brands fa-instagram"></a>
+    <a href="#" class="fa-brands fa-youtube"></a>
+  </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Map Embed -->
+  <section class="bg-light py-5">
+    <div class="container">
+      <h3 class="text-center mb-4">Find Us on the Map</h3>
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="//www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29420.777161089252!2d89.54473761433964!3d22.817386680088212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff90193c82d64b%3A0xd48ce5c464563d6d!2sKhulna%20City%2C%20Khulna!5e0!3m2!1sen!2sbd!4v1763750750543!5m2!1sen!2sbd" 
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+<footer class="bg-dark text-white pt-4 pb-2 mt-5">
+  <div class="container text-center">
+    <h5 class="mb-3">Follow Us</h5>
+    <div class="mb-4">
+      <a href="https://facebook.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://twitter.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://youtube.com" class="text-white fs-5" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p class="mb-0 small">&copy; 2025 Plant Paradise. All rights reserved.</p>
+  </div>
+</footer>
+
+     <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

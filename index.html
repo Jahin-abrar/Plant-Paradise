@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plant Paradise - Online Plant Store</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navigation Bar Start -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-success sticky-top">
+      <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="#">Plant Paradise</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="products.html"> products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="services.html"> Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navigation Bar End -->
+
+    <body>
+  <!-- Navbar here (from previous step) -->
+
+  <!-- Welcome Banner -->
+  <section class="welcome-banner text-center text-white d-flex align-items-center" style="background-image: url('images/paradise.jpg'); height: 90vh; background-size: cover; background-position: center;">
+    <div class="container">
+      <h1 class="display-4 fw-bold" style="text-shadow: 2px 2px 4px #000;">Welcome to Plant Paradise</h1>
+      <p class="lead" style="text-shadow: 1px 1px 3px #000;">Your Online Store for Beautiful and Healthy Plants</p>
+      <a href="products.html" class="btn btn-success btn-lg mt-3">Shop Now</a>
+    </div>
+  </section>
+
+  <!--  -->
+
+  <!-- Featured Categories -->
+  <section class="categories py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Featured Categories</h2>
+      <div class="row g-4">
+        <div class="col-md-3 text-center">
+          <img src="images/IndoorPlants.jpg" alt="Indoor Plants" class="img-fluid rounded mb-2 h-18 w-20">
+          <h5>Indoor Plants</h5>
+        </div>
+        <div class="col-md-3 text-center">
+          <img src="images/OutdoorPlants.jpg" alt="Outdoor Plants" class="img-fluid rounded mb-2 h-18 w-50">
+          <h5>Outdoor Plants</h5>
+        </div>
+        <div class="col-md-3 text-center">
+          <img src="images/FloweringPlants.jpg" alt="Flowering Plants" class="img-fluid rounded mb-2 h-20 w-20">
+          <h5>Flowering Plants</h5>
+        </div>
+        <div class="col-md-3 text-center">
+          <img src="images/MedicinalPlants.jpg" alt="Medicinal Plants" class="img-fluid rounded mb-2 h-18 w-50">
+          <h5>Medicinal Plants</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seasonal Sale Promotion -->
+  <section class="seasonal-sale bg-success text-white text-center py-5">
+    <div class="container">
+      <h2 class="mb-3">Seasonal Sale - Up to 30% OFF!</h2>
+      <p class="mb-4">Grab your favorite plants at amazing discounts this season. Limited time offer.</p>
+      <a href="#" class="btn btn-light btn-lg">Shop Sale</a>
+    </div>
+  </section>
+
+  <!-- Short Introduction -->
+  <section class="introduction py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">About Plant Paradise</h2>
+      <p class="lead text-center mx-auto" style="max-width: 700px;">
+        At Plant Paradise, we believe in bringing nature closer to your home. Our collection features a wide variety of plants, from easy-to-care indoor beauties to vibrant outdoor selections. We are committed to quality, sustainability, and customer satisfaction.
+      </p>
+    </div>
+  </section>
+
+  <!-- Scrolling Customer Reviews -->
+  <section class="customer-reviews bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">What Our Customers Say</h2>
+      <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-inner text-center">
+          <div class="carousel-item active">
+            <p class="fs-5 fst-italic">"Excellent quality plants and fast delivery. My home looks so fresh now!"</p>
+            <small>- Ayesha R.</small>
+          </div>
+          <div class="carousel-item">
+            <p class="fs-5 fst-italic">"Love their customer service and the plant care tips they provide."</p>
+            <small>- Karim M.</small>
+          </div>
+          <div class="carousel-item">
+            <p class="fs-5 fst-italic">"A wide variety of plants to choose from, all healthy and beautiful."</p>
+            <small>- Nadia S.</small>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <h1 class="ab">About</h1>
+
+  <!-- Shop's Story -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Story</h2>
+      <p class="lead text-center mx-auto" style="max-width: 800px;">
+        Plant Paradise started its journey in 2015 with a mission to bring the joy of greenery into every home. From a small backyard setup to a full-fledged online plant nursery, our story is rooted in love for nature and a passion for sustainable living.
+      </p>
+    </div>
+  </section>
+
+  <!-- Team Members -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Meet Our Team</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-3 text-center">
+          <img src="images/jahin.jpg" class="rounded-circle img-fluid mb-2" alt="Team Member" style="width:150px; height:150px;">
+          <h5>Jahin Abrar</h5>
+          <p class="text-muted">Founder & CEO</p>
+        </div>
+        <div class="col-md-3 text-center">
+          <img src="images/sobuj.jpg" class="rounded-circle img-fluid mb-2" alt="Team Member" style="width:150px; height:150px;">
+          <h5>Sobuj Roy</h5>
+          <p class="text-muted">Head of Operations</p>
+        </div>
+        <div class="col-md-3 text-center">
+          <img src="images/rehan.jpg" class="rounded-circle img-fluid mb-2" alt="Team Member" style="width:150px; height:150px;">
+          <h5>Amanul Hoque</h5>
+          <p class="text-muted">Plant Care Specialist</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision and Mission -->
+  <section class="py-5 bg-success text-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h2>Our Vision</h2>
+          <p>To be the most trusted online destination for plant lovers across the country, encouraging a greener lifestyle for everyone.</p>
+        </div>
+        <div class="col-md-6">
+          <h2>Our Mission</h2>
+          <p>We aim to provide healthy, sustainable, and beautiful plants with proper care guidance, while also supporting eco-friendly practices at every step.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eco-Friendly Promise -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-3">Our Eco-Friendly Promise</h2>
+      <p class="lead mx-auto" style="max-width: 700px;">
+        From biodegradable packaging to organic fertilizers, we are committed to reducing our environmental footprint. Every plant you buy supports a greener planet.
+      </p>
+      <img src="images/Eco-FriendlyPromise.jpg" alt="Eco Friendly" class="img-fluid mt-3 rounded" style="max-height: 300px;">
+    </div>
+  </section>
+
+  <!-- Store Location Map -->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-3">Visit Our Store</h2>
+      <p class="mb-4">Find us at our physical location and explore our plants in person.</p>
+      <img src="images/storelocationmap.jpg" alt="Store Location Map">
+      <p class="mt-2 text-muted">You will find us in all districts of the country.</p>
+    </div>
+  </section>
+
+  <h1 class="pro">Products</h1>
+
+  <!-- Products Section -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Plants Collection</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/IndoorPlants.jpg" class="card-img-top" alt="Indoor Plant">
+            <div class="card-body">
+              <h5 class="card-title">Indoor Plant</h5>
+              <p class="card-text">Perfect for brightening up your home interiors.</p>
+              <a href="#" class="btn btn-success">Buy Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Repeat for more products -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/OutdoorPlants.jpg" class="card-img-top" alt="Outdoor Plant">
+            <div class="card-body">
+              <h5 class="card-title">Outdoor Plant</h5>
+              <p class="card-text">Ideal for balconies, gardens and outdoor spaces.</p>
+              <a href="#" class="btn btn-success">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat for more products -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/FloweringPlants.jpg" class="card-img-top" alt="Outdoor Plant">
+            <div class="card-body">
+              <h5 class="card-title">Flowering Plants</h5>
+              <p class="card-text">Ideal for balconies, gardens and outdoor spaces.</p>
+              <a href="#" class="btn btn-success">Buy Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Add more cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter Section -->
+  <section class="bg-light py-4">
+    <div class="container">
+      <h2 class="text-center mb-4">Browse Our Collection</h2>
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <button class="btn btn-outline-success">Indoor</button>
+        <button class="btn btn-outline-success">Outdoor</button>
+        <button class="btn btn-outline-success">Bonsai</button>
+        <button class="btn btn-outline-success">Succulents</button>
+        <button class="btn btn-outline-success">Air Purifying</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Product Card Start -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/snakeplant.jpg" class="card-img-top" alt="Snake Plant">
+            <div class="card-body">
+              <h5 class="card-title">Snake Plant</h5>
+              <p class="card-text text-muted">৳450 - Excellent air purifier for bedrooms.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product Card End -->
+
+        <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/minibonsaitree.jpg" class="card-img-top" alt="Bonsai Tree">
+            <div class="card-body">
+              <h5 class="card-title">Mini Bonsai Tree</h5>
+              <p class="card-text text-muted">৳850 - Perfect for desk or tabletop decor.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-warning text-dark">Medium Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/alovera.jpg" class="card-img-top" alt="Aloe Vera">
+            <div class="card-body">
+              <h5 class="card-title">Aloe Vera</h5>
+              <p class="card-text text-muted">৳300 - Medicinal and easy to maintain.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/JadePlant.jpg" class="card-img-top" alt="JadePlant">
+            <div class="card-body">
+              <h5 class="card-title">Jade Plant</h5>
+              <p class="card-text text-muted">৳300 - Jade plants help improve indoor air quality by absorbing carbon dioxide and releasing oxygen</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/kamini.jpg" class="card-img-top" alt="Kamini">
+            <div class="card-body">
+              <h5 class="card-title">Kamini</h5>
+              <p class="card-text text-muted">৳300 -Like many green plants, Kamini helps purify the air by absorbing pollutants and releasing oxygen..</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Another Product -->
+        <div class="col-md-4">
+          <div class="card product-card h-100">
+            <img src="images/Cactus.jpg" class="card-img-top" alt="Cactus">
+            <div class="card-body">
+              <h5 class="card-title">Cactus</h5>
+              <p class="card-text text-muted">৳300 - Their unique shapes and textures add a modern, decorative touch to homes, offices, and gardens.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge bg-success">Easy Care</span>
+                <button class="btn btn-outline-danger btn-sm">♡ Wishlist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more products as needed -->
+      </div>
+    </div>
+  </section>
+
+  <h1 class="srv">Services</h1>
+
+  <!-- Page Header -->
+  <header class="bg-light text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Our Services</h1>
+      <p class="lead text-muted">Enhancing your plant experience — from doorstep delivery to expert care.</p>
+    </div>
+  </header>
+
+  <!-- Services List -->
+  <section class="py-5">
+    <div class="container">
+      <!-- Delivery Info -->
+      <div class="row mb-5 align-items-center">
+        <div class="col-md-6">
+          <img src="images/PlantDelivery.jpg" alt="Plant Delivery" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+          <h3>Plant Delivery</h3>
+          <p>We deliver fresh, healthy plants right to your doorstep across Bangladesh. All plants are carefully packed in eco-friendly boxes with care instructions included.</p>
+        </div>
+      </div>
+
+      <!-- Monthly Subscription -->
+      <div class="row mb-5 align-items-center flex-md-row-reverse">
+        <div class="col-md-6">
+          <img src="images/MonthlyPlantSubscription.jpg" alt="Subscription" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+          <h3>Monthly Plant Subscription</h3>
+          <p>Get a surprise plant delivered to your home every month! Choose from Starter, Enthusiast, or Family packages starting at just ৳499/month.</p>
+        </div>
+      </div>
+
+      <!-- Gift Wrapping -->
+      <div class="row mb-5 align-items-center">
+        <div class="col-md-6">
+          <img src="images/GiftWrappingService.jpg" alt="Gift Wrapping" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+          <h3>Gift Wrapping Service</h3>
+          <p>Send love with plants! We offer beautiful gift wrapping and custom messages for birthdays, anniversaries, and special occasions.</p>
+        </div>
+      </div>
+
+      <!-- Decoration Service -->
+      <div class="row mb-5 align-items-center flex-md-row-reverse">
+        <div class="col-md-6">
+          <img src="images/Home&OfficePlantDecoration.jpg" alt="Decoration Service" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+          <h3>Home & Office Plant Decoration</h3>
+          <p>Want to green your space? We offer customized plant decoration for homes, cafes, and offices with maintenance guidance included.</p>
+        </div>
+      </div>
+
+      <!-- Plant Doctor -->
+      <div class="row mb-5 align-items-center">
+        <div class="col-md-6">
+          <img src="images/PlantDoctor(Consultation).jpg" alt="Plant Doctor" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+          <h3>Plant Doctor (Consultation)</h3>
+          <p>Having trouble with your plant? Our expert "Plant Doctors" provide virtual or in-person consultations to diagnose and treat plant issues.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <h1 class="bl">Blog</h1>
+
+  <!-- Page Header -->
+  <header class="bg-light text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Plant Care Tips & Articles</h1>
+      <p class="lead text-muted">Your guide to growing greener, healthier plants all year round.</p>
+    </div>
+  </header>
+
+  <!-- Blog Sections -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Plant Care Articles -->
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/PlantCareBasicsforBeginners.jpg" class="card-img-top" alt="Plant Care">
+            <div class="card-body">
+              <h4 class="card-title">Plant Care Basics for Beginners</h4>
+              <p class="card-text">Learn how to keep your houseplants alive and happy with easy care techniques for beginners.</p>
+              <a href="#" class="btn btn-success btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seasonal Planting Guide -->
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/SeasonalPlantingGuide(Autumn2025).jpg" class="card-img-top" alt="Seasonal Planting">
+            <div class="card-body">
+              <h4 class="card-title">Seasonal Planting Guide (Autumn 2025)</h4>
+              <p class="card-text">Know what to plant this season for best results in your garden or balcony space.</p>
+              <a href="#" class="btn btn-success btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pest Control Tips -->
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/NaturalPestControlforIndoorPlants.jpg" class="card-img-top" alt="Pest Control">
+            <div class="card-body">
+              <h4 class="card-title">Natural Pest Control for Indoor Plants</h4>
+              <p class="card-text">Say goodbye to harmful bugs! Try these safe and organic ways to protect your plants.</p>
+              <a href="#" class="btn btn-success btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Watering & Sunlight Tips -->
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="images/Watering&SunlightTipsbyPlantType.jpg" class="card-img-top" alt="Watering Tips">
+            <div class="card-body">
+              <h4 class="card-title">Watering & Sunlight Tips by Plant Type</h4>
+              <p class="card-text">How much water and sunlight does your plant need? A helpful breakdown by plant category.</p>
+              <a href="#" class="btn btn-success btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <h1 class="cont">Contact</h1>
+
+   <!-- Header -->
+  <header class="bg-light text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Get in Touch</h1>
+      <p class="lead text-muted">We'd love to hear from you. Drop us a message or visit our store!</p>
+    </div>
+  </header>
+
+  <!-- Contact Form & Info -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Contact Form -->
+        <div class="col-md-6">
+          <h3>Contact Form</h3>
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required />
+            </div>
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="subject" placeholder="Subject" required />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-6">
+          <h3>Contact Information</h3>
+          <p><strong>Phone:</strong> +880 1234 567890</p>
+          <p><strong>Email:</strong> support@plantparadise.com</p>
+          <p><strong>Address:</strong> House #12, Green Street, Dhanmondi, Dhaka, Bangladesh</p>
+
+          <h4 class="mt-4">Business Hours</h4>
+          <ul class="list-unstyled">
+            <li>Monday - Friday: 9:00 AM – 6:00 PM</li>
+            <li>Saturday: 10:00 AM – 4:00 PM</li>
+            <li>Sunday: Closed</li>
+          </ul>
+
+          <h4 class="mt-4">Follow Us</h4>
+          <div class="social-icons">
+    <a href="#" class="fa-brands fa-facebook-f"></a>
+    <a href="#" class="fa-brands fa-twitter"></a>
+    <a href="#" class="fa-brands fa-instagram"></a>
+    <a href="#" class="fa-brands fa-youtube"></a>
+  </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Map Embed -->
+  <section class="bg-light py-5">
+    <div class="container">
+      <h3 class="text-center mb-4">Find Us on the Map</h3>
+      <div class="ratio ratio-16x9">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.846333940219!2d90.38657277505718!3d23.751403378689955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755bf5b1fcbd6e7%3A0xb5b9a3f4075d1c49!2sDhanmondi%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1694694413517!5m2!1sen!2sbd" 
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Footer -->
+<footer class="bg-dark text-white pt-4 pb-2 mt-5">
+  <div class="container text-center">
+    <h5 class="mb-3">Follow Us</h5>
+    <div class="mb-4">
+      <a href="https://facebook.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://twitter.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com" class="text-white me-3 fs-5" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://youtube.com" class="text-white fs-5" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p class="mb-0 small">&copy; 2025 Plant Paradise. All rights reserved.</p>
+  </div>
+</footer>
+     <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+  
+  
+
+    <script src="script.js"></script>
+
+    
+</body>
+</html>

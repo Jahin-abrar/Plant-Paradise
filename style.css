@@ -1,0 +1,180 @@
+/* style.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f9f4;
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #c1f0c1 !important;
+}
+
+/* Welcome Banner text shadow is inline, but you can add here if you want */
+.welcome-banner {
+  /* fallback for older browsers */
+  background-repeat: no-repeat;
+}
+
+/* Category headings */
+.categories h5 {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* Seasonal sale button hover */
+.seasonal-sale .btn:hover {
+  background-color: #155724;
+  color: #d4edda;
+}
+
+/* Customer reviews carousel */
+.customer-reviews p {
+  max-width: 600px;
+  margin: 0 auto 15px;
+  color: #444;
+}
+
+.customer-reviews small {
+  display: block;
+  margin-bottom: 25px;
+  color: #666;
+  font-weight: 600;
+}
+
+/* About Us Page Styles */
+section h2 {
+  font-weight: 700;
+}
+
+.team-member img {
+  border: 3px solid #28a745;
+}
+
+.bg-success h2 {
+  color: #fff;
+}
+
+/* Product Card Custom Styles */
+.product-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.product-card .btn-outline-danger {
+  font-size: 14px;
+  padding: 4px 8px;
+  transition: 0.3s ease;
+}
+
+.product-card .btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+/* Services Page Styles */
+section h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+img.shadow {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Blog Cards */
+.card-title {
+  font-weight: 600;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Contact Page Styling */
+form .form-control {
+  border-radius: 0.375rem;
+  border: 1px solid #ccc;
+}
+
+section h3, section h4 {
+  font-weight: 600;
+}
+
+footer a:hover {
+  color: #28a745; /* Bootstrap green */
+  text-decoration: none;
+}
+.social-icons {
+    text-align: start;
+    padding: 20px 0;
+  }
+
+  .social-icons a {
+    color: skyblue;
+    font-size: 24px;
+    margin: 0 5px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .social-icons a:hover {
+    color: rgb(255, 81, 0);
+  }
+
+  .ab{
+    text-align: center;
+    color: rgb(17, 109, 22);
+  }
+
+  .pro{
+    text-align: center;
+    color: rgb(17, 109, 22);
+  }
+
+  .srv{
+    text-align: center;
+    color: rgb(17, 109, 22);
+  }
+
+  .bl{
+    text-align: center;
+    color: rgb(17, 109, 22);
+  }
+  .cont{
+    text-align: center;
+    color: rgb(17, 109, 22);
+  }
+
+  /* Scroll-to-top button */
+    #scrollBtn {
+      position: fixed;
+      bottom: 90px; /* Above the footer */
+      right: 30px;
+      z-index: 1000;
+      background-color: skyblue;
+      color: white;
+      border: none;
+      outline: none;
+      padding: 12px 16px;
+      border-radius: 50px;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      display: none; /* Hidden by default */
+      transition: background-color 0.3s ease;
+    }
+
+   
+
